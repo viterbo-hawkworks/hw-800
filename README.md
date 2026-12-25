@@ -1,49 +1,14 @@
 <div align="center">
-  <img src="assets/brand/banner.png" alt="HW-800 — HAWK WORKS early octocopter" width="100%">
+  <img src="assets/brand/banner.png" alt="HW-800 - archived HAWK WORKS redirect" width="100%">
 </div>
 
-# HW-800 — Early 8-prop HAWK WORKS aircraft
+# HW-800 - moved into the HW-80X class repo
 
-**Repository status:** stub — created 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been recovered yet.
+**This repository is archived.** The HW-800 record now lives in the airframe-class repo **[viterbo-hawkworks/hw-80x](https://github.com/viterbo-hawkworks/hw-80x)**. Each HAWK WORKS airframe class now has one repository, and individual aircraft live in folders inside it.
 
-| Quick facts | |
-|---|---|
-| Designation | HW-800 |
-| Propulsion | 8 props (octocopter) |
-| Airframe class / unit | Class 0, unit 0 |
-| Role | Early HAWK WORKS 8-prop aircraft, alongside HW-600 |
-| Built? | Yes |
-| Current condition / location | TBC — not yet inventoried |
-| Revival status | None recorded |
-| Related repos | `hw-600` (other early aircraft) |
-
-## What it was
-
-HW-800 was one of the program's first two known drone designs, alongside **HW-600**, and the only known 8-propeller (octocopter) aircraft in the fleet. Its purpose (heavy lift? endurance? payload testing?), configuration, build date, and history are **TBC**.
-
-## Current condition and custody
-
-Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) and [where is everything](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/where-is-everything.md).
-
-## Open questions
-
-- What was HW-800 built for, and what did it carry?
-- What frame, motors, ESCs, batteries, and flight controller did it use?
-- When was it built relative to HW-600, and was it ever rebuilt under a later designation (e.g. the third-year HW-6XX project)?
-- Is there an 8-prop class beyond unit 0, or anything after it?
-- Where is it now and in what condition?
-
-## What should live in this repo once found
-
-- Photos, design files/drawings, BOM, reports/slides
-- Firmware/parameters and flight logs
-- Notes on its role and any payloads it flew
-
-## Sources
-
-- 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
-
-[Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
+- **[HW-800 record](https://github.com/viterbo-hawkworks/hw-80x/tree/main/hw-800)** — everything specific to HW-800
+- **[HW-80X class repo](https://github.com/viterbo-hawkworks/hw-80x)** — class 0, 8-prop early octocopter
+- **[Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md)** — all aircraft and their class repos
 
 ---
 
